@@ -1,8 +1,8 @@
 # Privacy Policy for PlanNest
 
-Effective date: July 8, 2026
+Effective date: August 5, 2026
 
-PlanNest is a personal calendar and schedule management app. This Privacy Policy explains how information is handled in PlanNest v1.0.0.
+PlanNest is a personal calendar and schedule management app. This Privacy Policy explains how information is handled in PlanNest, including version 3.0.0.
 
 ## Contact
 
@@ -12,21 +12,21 @@ support@passmate.jp
 
 ## Information You Enter in PlanNest
 
-PlanNest lets you create and manage personal calendar information, including:
+PlanNest lets you create and manage personal schedule information, including:
 
-- Events
-- Calendar information
-- Event titles
-- Dates and times
-- Notes
-- Event colors
+- Events and event titles
+- Calendars and calendar names
+- Dates, times, and all-day settings
+- Recurrence settings
+- Notes and colors
+- Calendar visibility preferences
 - Reminder and notification settings
 
-In PlanNest v1.0.0, this information is stored locally on your device.
+This information is stored locally on your device.
 
 ## Local Storage
 
-PlanNest v1.0.0 does not require an account or login. It does not provide cloud sync. It does not send your event, calendar, note, or reminder data to the developer's servers.
+PlanNest does not require an account or login. It does not provide cloud sync or shared calendars. It does not send your event, calendar, recurrence, note, color, or reminder data to the developer's servers.
 
 Your schedule data is stored on your device using local app storage. If you delete the app or clear app data, locally stored data may be deleted according to your device and operating system behavior.
 
@@ -38,37 +38,39 @@ PlanNest does not send your event details to the developer's servers to deliver 
 
 ## Advertising
 
-PlanNest v1.0.0 includes AdMob banner advertising.
+PlanNest includes Google AdMob banner advertising. It does not use interstitial, rewarded, app open, or native ads.
 
-Google and AdMob may process information for ad delivery, fraud prevention, measurement, and analytics. Depending on your region, device settings, consent choices, and Google's services, this may include data such as approximate location, device identifiers, advertising data, usage data, diagnostics data, and related technical information.
+PlanNest requests non-personalized banner ads and does not request Apple's App Tracking Transparency permission. Where required, Google's User Messaging Platform is used to request or manage advertising consent and privacy choices.
+
+Google and AdMob may process information for ad delivery, fraud prevention, measurement, consent management, and diagnostics. Depending on your region, device settings, consent choices, and Google's services, this may include approximate location, device identifiers, advertising data, usage data, diagnostics data, consent signals, and related technical information.
 
 For more information about how Google uses information from apps that use its services, visit:
 
 https://policies.google.com/technologies/partner-sites
 
-## No Login, Cloud Sync, AI, or Purchases
+## No Login, Sharing, Cloud Sync, AI, or Purchases
 
-PlanNest v1.0.0 does not include:
+PlanNest 3.0.0 does not include:
 
 - Account login
+- Shared calendars or invite links
 - Cloud sync
-- Shared calendars
-- Invite links
 - Artificial intelligence features
 - In-app purchases
 - Subscriptions
+- External calendar synchronization
 
 ## Contact Support
 
 PlanNest includes a Contact Support option. If you choose to contact support, your email app opens and you decide what to send.
 
-Support emails are sent only when you voluntarily send them from your email app. The email may include information you type and basic app details included in the email template, such as app name, version, build, platform, and operating system version placeholder text.
+Support emails are sent only when you voluntarily send them from your email app. The email may include information you type and basic app details included in the email template, such as app name, version, build, platform, and operating system version.
 
 ## Third-Party Services
 
-PlanNest uses Google AdMob for banner advertising. Google may collect and process data as described in Google's policies and SDK documentation.
+PlanNest uses Google AdMob and Google's User Messaging Platform for banner advertising and applicable consent handling. Google may collect and process data as described in Google's policies and SDK documentation.
 
-PlanNest does not use third-party services to store your calendar or event data in v1.0.0.
+PlanNest does not use third-party services to store your calendar or event data.
 
 ## Children's Privacy
 
