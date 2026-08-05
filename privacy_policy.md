@@ -38,7 +38,7 @@ PlanNest does not send your event details to the developer's servers to deliver 
 
 ## Advertising
 
-PlanNest includes Google AdMob banner advertising. It does not use interstitial, rewarded, app open, or native ads.
+The Free version of PlanNest includes Google AdMob banner advertising. PlanNest Pro does not display banner ads. PlanNest does not use interstitial, rewarded, app open, or native ads.
 
 PlanNest requests non-personalized banner ads and does not request Apple's App Tracking Transparency permission. Where required, Google's User Messaging Platform is used to request or manage advertising consent and privacy choices.
 
@@ -48,7 +48,21 @@ For more information about how Google uses information from apps that use its se
 
 https://policies.google.com/technologies/partner-sites
 
-## No Login, Sharing, Cloud Sync, AI, or Purchases
+## PlanNest Pro Subscriptions
+
+PlanNest offers optional monthly and annual auto-renewable subscriptions through Apple's App Store. RevenueCat is used to validate purchases, manage subscription entitlement status, and support purchase restoration.
+
+PlanNest does not use a custom account identifier for RevenueCat. The RevenueCat SDK generates an anonymous customer identifier. RevenueCat may process purchase history and subscription information such as product identifiers, transaction and receipt information, purchase, renewal, expiration, cancellation, and refund status, storefront locale and currency, and related app or device technical information needed to provide subscription functionality and analytics.
+
+PlanNest uses this information to unlock Pro features, remove banner ads for Pro subscribers, prevent purchase fraud, restore purchases, and understand subscription performance. It is not used by PlanNest for cross-app tracking or personalized advertising.
+
+Payment information such as full card or bank details is handled by Apple and is not received by PlanNest or the developer. Subscription management and cancellation are handled through the user's Apple account settings.
+
+For more information about RevenueCat's privacy practices, visit:
+
+https://www.revenuecat.com/privacy/
+
+## No Login, Sharing, Cloud Sync, or AI
 
 PlanNest 3.0.0 does not include:
 
@@ -56,8 +70,6 @@ PlanNest 3.0.0 does not include:
 - Shared calendars or invite links
 - Cloud sync
 - Artificial intelligence features
-- In-app purchases
-- Subscriptions
 - External calendar synchronization
 
 ## Contact Support
@@ -68,7 +80,9 @@ Support emails are sent only when you voluntarily send them from your email app.
 
 ## Third-Party Services
 
-PlanNest uses Google AdMob and Google's User Messaging Platform for banner advertising and applicable consent handling. Google may collect and process data as described in Google's policies and SDK documentation.
+PlanNest uses Google AdMob and Google's User Messaging Platform for Free-plan banner advertising and applicable consent handling. Google may collect and process data as described in Google's policies and SDK documentation.
+
+PlanNest uses RevenueCat for subscription purchase validation, entitlement status, analytics, and purchase restoration. RevenueCat processes purchase history and related technical information as described above.
 
 PlanNest does not use third-party services to store your calendar or event data.
 
